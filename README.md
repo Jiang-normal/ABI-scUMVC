@@ -1,1 +1,1 @@
-# ABI-scUMVC
+# Official PyTorch implementation of ABI-scUMVC.
